@@ -1,5 +1,4 @@
 `#!/usr/bin/env python3`
-`"""Recover the flag by diffing the challenge image against the pristine original."""`
 `import sys`
 `from PIL import Image`
 
